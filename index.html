@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sofiya | BCA Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="nav">
+    <div class="container">
+      <a class="logo" href="#">Sofiya</a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="hamburger" id="hamburger">☰</button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>Hi, I'm <span class="accent">Sofiya</span></h1>
+        <p class="lead">BCA student passionate about web development and UI/UX design.</p>
+        <a href="#projects" class="btn">See My Work</a>
+        <a href="#contact" class="btn ghost">Contact Me</a>
+      </div>
+
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=400" alt="Sofiya" class="avatar">
+        <ul class="quick-info">
+          <li><strong>Course:</strong> BCA</li>
+          <li><strong>College:</strong> XYZ College</li>
+          <li><strong>Email:</strong> sofiya@example.com</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about container">
+    <h2>About Me</h2>
+    <p>I'm a Bachelor of Computer Applications student with interests in web technologies, databases, and design. I enjoy creating clean and modern user interfaces.</p>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects container">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="project">
+        <h3>Portfolio Website</h3>
+        <p>A responsive portfolio using HTML, CSS, and JavaScript.</p>
+      </div>
+      <div class="project">
+        <h3>Library Management System</h3>
+        <p>A CRUD application built using PHP and MySQL.</p>
+      </div>
+      <div class="project">
+        <h3>To-Do App</h3>
+        <p>A simple to-do list using vanilla JS and local storage.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills container">
+    <h2>Skills</h2>
+    <div class="skill-list">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>SQL</span>
+      <span>Git</span>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact container">
+    <h2>Contact</h2>
+    <form id="contactForm">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" rows="5" placeholder="Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+      <p id="formMessage" class="form-message"></p>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    © <span id="year"></span> Sofiya | BCA Student
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

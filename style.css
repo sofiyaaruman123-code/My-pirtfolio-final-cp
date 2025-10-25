@@ -1,0 +1,169 @@
+:root {
+  --bg: #050406;
+  --violet: #8a4dff;
+  --text: #d9d4ff;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* Navigation */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0b0910;
+  padding: 10px 40px;
+}
+
+.logo {
+  color: var(--violet);
+  font-size: 24px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.nav-links a {
+  color: var(--text);
+  margin: 0 12px;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  color: var(--violet);
+}
+
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--violet);
+  font-size: 22px;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 40px;
+}
+
+.hero-text h1 {
+  font-size: 40px;
+}
+
+.accent {
+  color: var(--violet);
+}
+
+.lead {
+  color: #b9b3ff;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background: var(--violet);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.btn.ghost {
+  border: 1px solid var(--violet);
+  background: transparent;
+  margin-left: 10px;
+}
+
+/* Hero Card */
+.hero-card {
+  background: #0b0910;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.quick-info {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Sections */
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+h2 {
+  color: var(--violet);
+}
+
+/* Projects */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.project {
+  background: #0f0d13;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* Skills */
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-list span {
+  background: #1a1522;
+  color: var(--violet);
+  padding: 8px 14px;
+  border-radius: 20px;
+}
+
+/* Contact */
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contact input,
+.contact textarea {
+  background: #0b0910;
+  border: 1px solid var(--violet);
+  padding: 10px;
+  color: var(--text);
+  border-radius: 8px;
+}
+
+.form-message {
+  color: #b9b3ff;
+  font-size: 14px;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: #0b0910;
+  color: #8c8c8c;
+}
